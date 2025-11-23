@@ -1,0 +1,4 @@
+[AzureOpenAI]
+API_KEY = 你的API KEY
+END_POINT = 你的端點
+DEPLOYMENT_NAME_GPT4o_Mini = 模型名稱
